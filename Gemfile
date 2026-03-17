@@ -18,7 +18,7 @@ gem "jbuilder"
 gem "oj"
 
 # Authentication & Security
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 gem "jwt", "~> 2.7"
 gem "omniauth-google-oauth2", "~> 1.2"
 gem "rack-attack", "~> 6.7"
