@@ -40,7 +40,7 @@ gem "discard", "~> 1.3"
 gem "connection_pool", "~> 2.4"
 gem "redis", "~> 5.0"
 gem "sidekiq", "~> 7.2"
-gem "sidekiq-cron", "~> 1.12"
+gem "sidekiq-cron", "~> 2.4"
 
 # File uploads
 gem "aws-sdk-s3", "~> 1.141"
