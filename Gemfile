@@ -19,7 +19,7 @@ gem "oj"
 
 # Authentication & Security
 gem "devise", "~> 4.9"
-gem "jwt", "~> 2.7"
+gem "jwt", "~> 3.2"
 gem "omniauth-google-oauth2", "~> 1.2"
 gem "rack-attack", "~> 6.7"
 gem "rack-cors", "~> 2.0"
