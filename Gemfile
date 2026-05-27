@@ -44,7 +44,7 @@ gem "sidekiq-cron", "~> 1.12"
 
 # File uploads
 gem "aws-sdk-s3", "~> 1.141"
-gem "carrierwave", "~> 3.0"
+gem "carrierwave", "~> 3.1"
 gem "cloudinary", "~> 1.28"
 gem "image_processing", "~> 1.12"
 
